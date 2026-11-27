@@ -1,0 +1,14 @@
+@import url('https://fonts.googleapis.com/css2?family=Irish+Grover&display=swap');
+@import "tailwindcss";
+
+@theme {
+    --color-offwhite: #FFF8E1;
+    --color-brown: #4E2A14;
+    --color-red: #B91C1C;
+    --color-orange: #F97316;
+    --color-yellow: #FBBF24;
+    --color-green: #4CAF50;
+
+    --font-display: "Irish Grover", system-ui;
+    --font-mont: "Montserrat", sans-serif;
+}
