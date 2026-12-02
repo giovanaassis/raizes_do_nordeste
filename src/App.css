@@ -1,14 +1,20 @@
-@import url('https://fonts.googleapis.com/css2?family=Irish+Grover&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Irish+Grover&display=swap");
 @import "tailwindcss";
 
 @theme {
-    --color-offwhite: #FFF8E1;
-    --color-brown: #4E2A14;
-    --color-red: #B91C1C;
-    --color-orange: #F97316;
-    --color-yellow: #FBBF24;
-    --color-green: #4CAF50;
+  --color-offwhite: #fff8e1;
+  --color-brown: #4e2a14;
+  --color-red: #b91c1c;
+  --color-orange: #f97316;
+  --color-yellow: #fbbf24;
+  --color-green: #4caf50;
 
-    --font-display: "Irish Grover", system-ui;
-    --font-mont: "Montserrat", sans-serif;
+  --font-display: "Irish Grover", system-ui;
+  --font-mont: "Montserrat", sans-serif;
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-red text-white p-2 w-60 self-center font-semibold rounded-sm cursor-pointer hover:bg-[#921515];
+  }
 }
