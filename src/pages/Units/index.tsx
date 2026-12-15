@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 function Units() {
   return (
     <div>
@@ -39,9 +41,11 @@ function Units() {
           <p className="text-green-700 mt-4">Aberto</p>
         </label>
 
-        <button className="btn-primary">
-          CONFIRMAR
-        </button>
+        <Link to={"/menu"} className="m-auto">
+            <button className="btn-primary">
+              CONFIRMAR
+            </button>
+        </Link>
       </div>
     </div>
   );

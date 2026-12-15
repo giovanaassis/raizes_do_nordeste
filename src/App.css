@@ -18,3 +18,10 @@
     @apply bg-red text-white p-2 w-60 self-center font-semibold rounded-sm cursor-pointer hover:bg-[#921515];
   }
 }
+
+@layer base {
+  h2 {
+    font-size: 2em;
+    font-weight: 500;
+  }
+}
