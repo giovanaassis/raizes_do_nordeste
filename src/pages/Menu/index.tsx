@@ -1,5 +1,5 @@
 import { FiShoppingCart } from "react-icons/fi";
-import ComidaPromo from "../../assets/img/comida-promocional.png";
+import { EmblaCarousel } from "./EmblaCarousel";
 
 function Menu() {
   return (
@@ -27,7 +27,7 @@ function Menu() {
         <div>
             <p className="font-bold text-xl">Promoções</p>
 
-            <img src={ComidaPromo} alt="banner promoção" className="rounded-2xl mt-8"></img>
+            <EmblaCarousel />
         </div>
       </main>
     </div>
